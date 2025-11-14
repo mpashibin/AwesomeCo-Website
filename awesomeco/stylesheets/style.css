@@ -1,0 +1,127 @@
+h1, h2, h3, h4 {
+  margin-top: 0;
+}
+
+header > h1 {
+  background-color: #fff;
+  background-image: url(../images/awesomeco_logo_mobile.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  border-bottom: 1px solid #300;
+  height: 70px;
+  margin-bottom: 0;
+  text-indent: -9999px;
+}
+
+footer {
+  color: #FFF;
+  text-align: center;
+}
+
+nav > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav > ul > li {
+  border: 1px solid #333;
+  border-radius: 5px;
+  margin: 10px auto;
+  text-align: center;
+  width: 90%;
+}
+
+nav > ul > li > a {
+  background-color: #600;
+  color: #fff;
+  display: block;
+  text-decoration: none;
+}
+
+#wrapper {
+  background-color: #BC7277;
+}
+
+main {
+  background-color: #fff;
+  border-radius: 5px;
+  margin: 0 auto;
+  padding: 1%;
+  width: 88%;
+}
+
+@media only screen and (max-width: 767px) {
+  main > img {
+    /* display: none; */
+    max-width: 100%;
+    height: auto;
+  }
+
+  h1, h2, h3, h4 {
+    text-align: center;
+  }
+}
+
+
+@media only screen and (min-width: 768px) {
+  header > h1 {
+    background-image: url(../images/awesomeco_logo.png);
+    background-size: auto;
+    height: 100px;
+  }
+
+  main > img {
+    float: left;
+    margin-right: 1%;
+  }
+
+  main ul {
+    overflow: hidden;
+  }
+
+}
+
+@media only screen and (min-width: 768px) and (max-width: 959px) {
+  nav {
+    text-align: center;
+  }
+
+  nav > ul > li {
+    display: inline-block;
+    width: 20%;
+  }
+}
+
+@media only screen and (min-width: 960px) {
+  nav {
+    float: left;
+    width: 15%;
+  }
+
+  #wrapper {
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px #555;
+    margin: 0px auto;
+    overflow: hidden;
+    width: 80%;
+  }
+
+  header > h1 {
+    background-position: left;
+  }
+
+  main {
+    margin-left: 15%;
+    border-radius: 0;
+    width: 83%;
+  }
+
+  body {
+    background-color: #ddd;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(to bottom, #888, #DDD);
+  }
+
+}
